@@ -1,25 +1,27 @@
-<div align="center">
+# Hi, I'm Shayad Fakir 👋
 
-# Hey, I'm Shayad Fakir 👋
+Third-year Computer Engineering student building practical software, ML apps, and data systems.
 
-### Computer Engineering Student | AI/ML & Data Engineering
+## 🚀 What I'm into
+- AI / Machine Learning
+- Data Science & Data Engineering
+- Computer Vision
+- Full-Stack Development
 
-<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=900" width="600" alt="Developer workspace"/>
+## 🛠️ Tech Stack
+**Languages:** Python, C, C++, JavaScript, SQL
+**ML & Data:** Pandas, NumPy, Scikit-learn, Matplotlib
+**Web:** React, Node.js, Express, Flask, FastAPI
+**Databases:** MySQL, MongoDB, PostgreSQL
+**Tools:** Git, GitHub, Docker, Linux
 
-<br/>
+## 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=shayadfakir&show_icons=true&theme=github_dark" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shayadfakir&layout=compact&theme=github_dark" height="160" />
+</p>
 
-I enjoy exploring technology, solving problems, and building things with code.
+## 🤝 Connect
+[LinkedIn](https://www.linkedin.com/in/shayad-fakir-5) · [GitHub](https://github.com/shayadfakir) · [Portfolio](https://shayadfakir.dev) · shayadfakir2006@gmail.com
 
-<br/>
-
-<a href="https://github.com/Shayad-F-4">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/shayad-fakir-5">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://shayadfakir.dev">
-  <img src="https://img.shields.io/badge/Portfolio-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-</div>
+⭐ *Learning, building, and improving one project at a time.*
